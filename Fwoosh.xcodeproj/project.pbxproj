@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FE5900212E72047100ABC1EF /* AudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = FE5900202E72047100ABC1EF /* AudioKit */; };
+		FE5900242E72049900ABC1EF /* AudioKitEX in Frameworks */ = {isa = PBXBuildFile; productRef = FE5900232E72049900ABC1EF /* AudioKitEX */; };
+		FE5900272E7204B500ABC1EF /* AudioKitUI in Frameworks */ = {isa = PBXBuildFile; productRef = FE5900262E7204B500ABC1EF /* AudioKitUI */; };
+		FE59002A2E72051100ABC1EF /* SoundpipeAudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = FE5900292E72051100ABC1EF /* SoundpipeAudioKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		FEECF7752E4E6A4E00F1658D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -45,6 +52,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FE5900212E72047100ABC1EF /* AudioKit in Frameworks */,
+				FE5900272E7204B500ABC1EF /* AudioKitUI in Frameworks */,
+				FE59002A2E72051100ABC1EF /* SoundpipeAudioKit in Frameworks */,
+				FE5900242E72049900ABC1EF /* AudioKitEX in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -100,6 +111,10 @@
 			);
 			name = Fwoosh;
 			packageProductDependencies = (
+				FE5900202E72047100ABC1EF /* AudioKit */,
+				FE5900232E72049900ABC1EF /* AudioKitEX */,
+				FE5900262E7204B500ABC1EF /* AudioKitUI */,
+				FE5900292E72051100ABC1EF /* SoundpipeAudioKit */,
 			);
 			productName = Fwoosh;
 			productReference = FEECF7672E4E6A4B00F1658D /* Fwoosh.app */;
@@ -159,6 +174,10 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				FEF6BF812E56561E00A30AC6 /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */,
+				FE59001F2E72047100ABC1EF /* XCRemoteSwiftPackageReference "AudioKit" */,
+				FE5900222E72049900ABC1EF /* XCRemoteSwiftPackageReference "AudioKitEX" */,
+				FE5900252E7204B500ABC1EF /* XCRemoteSwiftPackageReference "AudioKitUI" */,
+				FE5900282E72051100ABC1EF /* XCRemoteSwiftPackageReference "SoundpipeAudioKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = FEECF7682E4E6A4B00F1658D /* Products */;
@@ -472,6 +491,38 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		FE59001F2E72047100ABC1EF /* XCRemoteSwiftPackageReference "AudioKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AudioKit/AudioKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.6.5;
+			};
+		};
+		FE5900222E72049900ABC1EF /* XCRemoteSwiftPackageReference "AudioKitEX" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AudioKit/AudioKitEX.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.6.2;
+			};
+		};
+		FE5900252E7204B500ABC1EF /* XCRemoteSwiftPackageReference "AudioKitUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AudioKit/AudioKitUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.3.7;
+			};
+		};
+		FE5900282E72051100ABC1EF /* XCRemoteSwiftPackageReference "SoundpipeAudioKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AudioKit/SoundpipeAudioKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.3;
+			};
+		};
 		FEF6BF812E56561E00A30AC6 /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/SimplyDanny/SwiftLintPlugins";
@@ -492,6 +543,26 @@
 			isa = XCSwiftPackageProductDependency;
 			package = FEF6BF812E56561E00A30AC6 /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */;
 			productName = "plugin:SwiftLintBuildToolPlugin";
+		};
+		FE5900202E72047100ABC1EF /* AudioKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE59001F2E72047100ABC1EF /* XCRemoteSwiftPackageReference "AudioKit" */;
+			productName = AudioKit;
+		};
+		FE5900232E72049900ABC1EF /* AudioKitEX */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE5900222E72049900ABC1EF /* XCRemoteSwiftPackageReference "AudioKitEX" */;
+			productName = AudioKitEX;
+		};
+		FE5900262E7204B500ABC1EF /* AudioKitUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE5900252E7204B500ABC1EF /* XCRemoteSwiftPackageReference "AudioKitUI" */;
+			productName = AudioKitUI;
+		};
+		FE5900292E72051100ABC1EF /* SoundpipeAudioKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE5900282E72051100ABC1EF /* XCRemoteSwiftPackageReference "SoundpipeAudioKit" */;
+			productName = SoundpipeAudioKit;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
